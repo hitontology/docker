@@ -2,18 +2,6 @@
 # https://docs.github.com/github/administering-a-repository/configuration-options-for-dependency-updates
 version: 2
 updates:
-  - package-ecosystem: "docker-compose"
-    directory: "/"
-    commit-message:
-      prefix: 'chore'
-      include: 'scope'
-    assignees: ["KonradHoeffner"]
-    schedule:
-      interval: "daily"
-      time: "07:30"
-      timezone: "Europe/Berlin"
-    cooldown:
-      default-days: 0
   - package-ecosystem: "gitsubmodule"
     directory: "/"
     commit-message:
@@ -21,8 +9,9 @@ updates:
       include: 'scope'
     assignees: ["KonradHoeffner"]
     schedule:
-      interval: "daily"
-      time: "07:30"
+      interval: "weekly"
+      day: "monday"
+      time: "08:00"
       timezone: "Europe/Berlin"
     cooldown:
       default-days: 0

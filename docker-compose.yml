@@ -53,7 +53,7 @@ services:
   # http://localhost/sparql
   # http://localhost/ontology
   proxy:
-    image: caddy:2-alpine
+    image: caddy:alpine
     profiles: ["proxy"]
     volumes:
       - ./Caddyfile:/etc/caddy/Caddyfile
